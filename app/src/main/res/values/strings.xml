@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Utility Hub</string>
+    <string name="hub_title">Utility Hub</string>
+    <string name="hub_subtitle">Оберіть інструмент</string>
+    <string name="page_first">Сторінка 1 з 2</string>
+    <string name="page_second">Сторінка 2 з 2</string>
+    <string name="currency_title">Конвертер валют</string>
+    <string name="amount_hint">Введіть суму</string>
+    <string name="convert">Розрахувати</string>
+    <string name="result_prefix">Результат:</string>
+    <string name="enter_amount">Будь ласка, введіть суму!</string>
+    <string name="invalid_number">Некоректний формат числа</string>
+    <string name="under_development">перебуває у розробці</string>
+</resources>

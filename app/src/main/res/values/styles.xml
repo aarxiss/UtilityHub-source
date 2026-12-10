@@ -1,0 +1,16 @@
+<resources>
+    <color name="ink">#17212B</color>
+    <color name="surface">#F5F7FA</color>
+    <color name="accent">#245B9E</color>
+    <color name="muted">#5C6875</color>
+    <style name="Theme.UtilityHub" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorPrimaryDark">@color/accent</item>
+        <item name="colorAccent">@color/accent</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:statusBarColor">@color/surface</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">@color/surface</item>
+    </style>
+</resources>
